@@ -6,7 +6,7 @@ End-to-end ASIC flow and post-layout verification of a 4-bit synchronous counter
 - **Tools:** LibreLane (Classic flow), OpenROAD / OpenSTA, KLayout, Icarus Verilog 11.0, GTKWave
 - **Run:** `runs/RUN_2026-12-31_15-51-15` — `81/81` stages, `0` signoff violations (STA: `+13.96 ns` setup WS, `+0.115 ns` hold WS)
 
-## Post-Layout Gate-Level Simulation (Step 13)
+## Post-Layout Gate-Level Simulation
 
 1. **Functional GLS (`-DFUNCTIONAL -DUNIT_DELAY='#1'`):**
    `./scripts/run_gls.sh` → **PASS (0 errors)** (`sim/counter_4bit_gls_func.vcd`)
