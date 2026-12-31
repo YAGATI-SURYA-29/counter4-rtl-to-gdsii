@@ -20,3 +20,7 @@ End-to-end ASIC flow and post-layout verification of a 4-bit synchronous counter
 | `max_ss_100C_1v60` | Max RC, SS, 100 C, 1.60 V | 1556 ps | 1438 ps | 1785 ps | 0 |
 
 **Timing-check caveat:** `iverilog 11.0` does not support `$setuphold`/`$recrem`/`$width`, leaving `D_delayed`/`CLK_delayed` undriven in `dfxtp_1`. `scripts/patch_sky130_dfxtp_sdf.py` bypasses those wires in a local `sim/` copy (and sets `notifier = 1'b0`) solely to simulate SDF `IOPATH`/`INTERCONNECT` delays; **OpenROAD/OpenSTA** remains the authoritative timing signoff.
+
+## Layout
+
+![counter_4bit GDS layout](reports/counter_4bit.png)
