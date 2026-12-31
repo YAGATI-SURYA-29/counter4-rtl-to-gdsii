@@ -1,0 +1,10 @@
+runs/
+sim/*.vvp
+sim/*.vcd
+*.log
+sim/sky130_fd_sc_hd_sdf.v
+sim/sdf_bind.v
+sim/*.log
+sim/*.err
+__pycache__/
+*.pyc
